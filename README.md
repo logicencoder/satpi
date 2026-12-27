@@ -4,6 +4,10 @@ An SAT>IP server for Linux (DVB-S/S2, DVB-T/T2, DVB-C), forked from
 [Barracuda09/SATPI](https://github.com/Barracuda09/SATPI) — all credit for the
 original project goes to its author.
 
+I wanted the open-source SatPI server to work on my Vu+ Duo 4K SE, a receiver with
+dual FBC tuners, where the upstream version delivered nothing on the second tuner
+bank. I fixed it and wrote down the investigation.
+
 This fork exists to make SatPI actually work on the **Vu+ Duo 4K SE**
 (Broadcom bcm7335 / NEXUS, dual FBC DVB-S2) — a box where upstream delivers
 no data at all on the second tuner bank and cannot switch DiSEqC
